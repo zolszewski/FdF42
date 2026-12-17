@@ -1,5 +1,9 @@
 # FdF
 
+<table>
+<tr>
+<td valign="top" width="60%">
+
 A small 3D wireframe viewer for elevation maps, built with C and MiniLibX.
 
 ## Build and run
@@ -12,6 +16,15 @@ make
 ```
 
 Run `make re` to rebuild from scratch; `make clean` removes build objects and MiniLibX.
+
+</td>
+<td width="40%" align="right">
+
+<img src="fdf_demo.gif" alt="FdF demo" width="400">
+
+</td>
+</tr>
+</table>
 
 ## Controls
 
